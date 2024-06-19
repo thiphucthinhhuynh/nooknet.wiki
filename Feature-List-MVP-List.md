@@ -21,5 +21,5 @@
 * Users should be able to unfollow another user.
 
 # 5. Search
-Users should be able to search for specific user's posts.
-Users should be able to view the results of their search.
+* Users should be able to search for a specific item by name, category, and or price.
+* Users should be able to view the results of their search.
