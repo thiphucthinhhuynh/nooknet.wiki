@@ -24,14 +24,14 @@
 
 ## Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+* As an unregistered and unauthorized user, I would like an easy-to-find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
   * When I'm on either the `/signup` or `/login` pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
-      * So that I can test the site's features and functionality without needing to stop and enter credentials.
+      * So that I can test the site's features and functionality without entering credentials.
 
 ## Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+* As a logged-in user, I want to log out via an easy-to-find log-out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
@@ -40,9 +40,15 @@
 
 ## Home 
 * I want to see new listings (all items)
+* I want to see a navigation bar
+* I want to see a sidebar
+* I want to browse by category
 
 ## Store
-
+* I want to create a store
+* I want to see my store
+* I want to update my store
+* I want to delete my store
 
 ## Items
 * I want to view all items
@@ -51,7 +57,7 @@
 * I want to delete an item from a store
 
 ## Follows
-* I want to see who follows me
-* I want to see who I follows
+* I want to see who follow me
+* I want to see who I follow
 * I want to follow another user
 * I want to unfollow another user
