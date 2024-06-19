@@ -39,13 +39,19 @@
 # 2. User Feed
 
 ## Home 
-
+* I want to see new listings (all items)
 
 ## Store
 
 
 ## Items
-
+* I want to view all items
+* I want to create an item for a store
+* I want to update an item
+* I want to delete an item from a store
 
 ## Follows
-
+* I want to see who follows me
+* I want to see who I follows
+* I want to follow another user
+* I want to unfollow another user
