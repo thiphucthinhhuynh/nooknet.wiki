@@ -11,16 +11,16 @@
   * `DELETE /api/store/:storeId`
 
 # Items 
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
+* View all Items
+  * `GET /api/items`
+* View all Items of a specific Store
+  * `GET /api/stores/:storeId/items`
+* Create an Item for a Store
+  * `POST /api/stores/:storeId/items`
+* Update an Item
+  * `PUT /api/items/:itemId`
+* Delete an Item
+  * `DELETE /api/items/:itemId`
 
 # Likes
 *
