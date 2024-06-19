@@ -22,26 +22,21 @@
 * Delete an Item
   * `DELETE /api/items/:itemId`
 
-# Likes
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-
 # Follows
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
+* User can view who follow them
+  * `GET /api/follow/current-followers`
+* User can view who they follow
+  * `GET /api/follow/current-followees`
+* User can follow another user
+  * `POST /api/follow/:receiverId`
+* User can unfollow another user
+  * `DELETE /api/follow/:receiverId`
+
+# Likes
+* View all Likes of a Store
+  * `GET /api/stores/:storeId/likes`
+* User can like a Store
+  * `POST /api/stores/:storeId/likes` 
+* User can unlike a Store
+* `DELETE /api/likes/:likeId`
+
