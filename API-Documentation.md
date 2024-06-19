@@ -38,5 +38,5 @@
 * User can like a Store
   * `POST /api/stores/:storeId/likes` 
 * User can unlike a Store
-* `DELETE /api/likes/:likeId`
+  * `DELETE /api/likes/:likeId`
 
