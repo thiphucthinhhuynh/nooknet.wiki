@@ -1,3 +1,3 @@
-![Gamazon Database Schema](https://gamazonthecapstone.s3.us-east-2.amazonaws.com/gamazon_database_schema.png)
+![Nooknet Database Schema](https://nooknet.s3.us-east-2.amazonaws.com/IMG_2833.png)
 
 
