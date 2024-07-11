@@ -56,6 +56,11 @@
 * I want to update an item
 * I want to delete an item from a store
 
+## Like
+* I want to view all likes of an item
+* I want to like an item
+* I want to unlike an item
+
 ## Follows
 * I want to see who follow me
 * I want to see who I follow
