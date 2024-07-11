@@ -10,12 +10,12 @@
 * Users should be able to update their item.
 * Users should be able to delete their item.
 
-# 3. Likes
+# 3. Like
 * Users should be able to view the likes of a store.
 * Users should be able to like a store.
 * Users should be able to unlike a store.
 
-# 4. Follows
+# 4. Follow
 * Users should be able to view who they follow.
 * Users should be able to follow another user.
 * Users should be able to unfollow another user.
