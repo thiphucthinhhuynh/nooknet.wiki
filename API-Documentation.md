@@ -1,6 +1,8 @@
 # Stores
 * View all Stores
   * `GET /api/stores`
+* Get details of a Store from a Store id  
+  * `GET /api/stores/:storeId`
 * View the store owned by the Current User
   * `GET /api/stores/current`
 * Create a Store
@@ -42,5 +44,8 @@
 * User can unfollow another user
   * `DELETE /api/follow/:receiverId`
 
+# Search
+* Get results of searching for Item or User by their name
+  * `GET /api/search`
 
 
