@@ -1,3 +1,3 @@
-![Nooknet Database Schema](https://nooknet.s3.us-east-2.amazonaws.com/IMG_2833.png)
+![Nooknet Database Schema](https://i.imghippo.com/files/DF4yf1720737175.png)
 
 
