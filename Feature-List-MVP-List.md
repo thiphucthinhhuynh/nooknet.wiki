@@ -11,9 +11,9 @@
 * Users should be able to delete their item.
 
 # 3. Like
-* Users should be able to view the likes of a store.
-* Users should be able to like a store.
-* Users should be able to unlike a store.
+* Users should be able to view the likes of an item.
+* Users should be able to like an item.
+* Users should be able to unlike an item.
 
 # 4. Follow
 * Users should be able to view who they follow.
