@@ -44,7 +44,7 @@
 * I want to see a sidebar
 * I want to browse by category
 
-## Store
+## Stores
 * I want to create a store
 * I want to see my store
 * I want to update my store
@@ -61,7 +61,7 @@
 * I want to like an item
 * I want to unlike an item
 
-## Follows
+## Follow
 * I want to see who follow me
 * I want to see who I follow
 * I want to follow another user
