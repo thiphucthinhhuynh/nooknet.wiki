@@ -15,6 +15,8 @@
   * `GET /api/items`
 * View all Items of a specific Store
   * `GET /api/stores/:storeId/items`
+* Get details of an Item from an Item id 
+  * `GET /api/items/:itemId`
 * Create an Item for a Store
   * `POST /api/stores/:storeId/items`
 * Update an Item
