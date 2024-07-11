@@ -66,3 +66,7 @@
 * I want to see who I follow
 * I want to follow another user
 * I want to unfollow another user
+
+## Search
+* I want to search for a specific item, or user by their name.
+* I want to see the results of my search.
