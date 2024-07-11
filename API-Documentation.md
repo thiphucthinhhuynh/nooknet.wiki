@@ -26,15 +26,15 @@
 * Delete an Item
   * `DELETE /api/items/:itemId`
 
-# Likes
-* View all Likes of a Store
-  * `GET /api/stores/:storeId/likes`
-* User can like a Store
-  * `POST /api/stores/:storeId/likes` 
-* User can unlike a Store
+# Like
+* View all Likes of an Item
+  * `GET /api/items/:itemId/likes`
+* User can like an Item
+  * `POST /api/items/:itemId/likes` 
+* User can unlike an Item
   * `DELETE /api/likes/:likeId`
 
-# Follows
+# Follow
 * User can view who follow them
   * `GET /api/follow/current-followers`
 * User can view who they follow
