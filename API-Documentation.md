@@ -44,6 +44,16 @@
 * User can unfollow another user
   * `DELETE /api/follow/:receiverId`
 
+# Review
+* View all Reviews of a Store
+  * `GET /api/stores/:storeId/reviews`
+* Create a Review for a Store
+  * `POST /api/stores/:storeId/reviews`
+* Update a Review
+  * `PUT /api/reviews/:reviewId`
+* Delete a Review
+  * `DELETE /api/reviews/:reviewId`
+
 # Search
 * Get results of searching for Item or User by their name
   * `GET /api/search`
